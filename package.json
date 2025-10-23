@@ -1,0 +1,30 @@
+{
+  "name": "human-in-loop-ai-supervisor",
+  "version": "1.0.0",
+  "description": "A MERN stack application for AI-human collaboration in customer support",
+  "main": "server/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": [
+    "mern",
+    "ai",
+    "human-in-loop",
+    "customer-support"
+  ],
+  "author": "AI Assistant",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "dotenv": "^17.2.3",
+    "livekit-server-sdk": "^2.14.0"
+  }
+}
